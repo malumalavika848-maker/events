@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Gemini Nexus",
+  "description": "A world-class AI creative suite leveraging the full power of Gemini 3 and 2.5 models for chat, image synthesis, real-time voice, and video generation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
